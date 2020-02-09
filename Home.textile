@@ -1,5 +1,5 @@
 Welcome to the PWMFanController wiki!
-Arduino fan controller 
+Arduino fan controller. </br>
 Проблема: Постоянно работающий вентилятор охлаждения в UPS. Шум крыльчатки. </br>
 Задача: управлять скоростью вращения вентилятора охлаждения в UPS Krown. </br>
 Режимы работы задают три светодиодных индикатора на панели UPS: </br>
