@@ -6,3 +6,13 @@ Arduino fan controller. </br>
 1-Работа от сети 220в </br>
 2-Работа от АКБ 12в </br>
 3-Аварийный режим </br>
+
+***
+# Схема сборки:
+!https://github.com/qwinmen/PWMFanController/blob/develop/img_resultConfig.PNG(img_resultConfig)!
+# Сборка на платке (вид спереди):
+!https://github.com/qwinmen/PWMFanController/blob/develop/img_front.jpg(img_front.jpg)!
+# Сборка на платке (вид сзади):
+!https://github.com/qwinmen/PWMFanController/blob/develop/img_back.jpg(img_back.jpg)!
+
+P.s.: в итоге ups не пережил испытаний и что то в нем сгорело.
